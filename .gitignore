@@ -1,0 +1,22 @@
+cat << 'EOF' > .gitignore
+# Raw datasets
+data/
+*.csv
+*.zip
+*.parquet
+
+# Python files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Credentials
+.env
+kaggle.json
+.databrickscfg
+
+# IDE settings
+.vscode/
+EOF
